@@ -1,0 +1,25 @@
+# Project-specific data & model artifacts
+data/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+
+# Keep your final heatmap image for the README, ignore temporary test plots
+!attention_proof.png
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE & OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
